@@ -1,0 +1,87 @@
+/* Social images. Built on the site's tokens and marks (../css/site.css). Fixed size, no motion. */
+html, body { margin: 0; overflow: hidden; }
+body { background: var(--paper); color: var(--ink); }
+.frame {
+  position: relative; width: var(--w, 1600px); height: var(--h, 900px); overflow: hidden;
+  padding: 60px 72px 52px; display: flex; flex-direction: column;
+}
+.mono { font-family: var(--mono); }
+
+/* ---------- launch card ---------- */
+.launch-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: start; }
+.launch-name { font-size: 150px; font-weight: 800; line-height: 0.86; letter-spacing: -0.05em; margin: 0 0 0 -6px; }
+.launch-line { font-size: 40px; line-height: 1.18; margin-top: 26px; letter-spacing: -0.01em; }
+.launch-caption { margin-top: 18px; font-size: 22px; color: var(--ink-3); }
+.launch-line cite { font-style: italic; }
+.launch-stats { display: grid; grid-template-columns: auto auto; column-gap: 18px; row-gap: 2px; align-items: baseline; padding-top: 6px; }
+.launch-stats .n { font-size: 52px; font-weight: 750; letter-spacing: -0.03em; text-align: right; line-height: 1.1; }
+.launch-stats .l { font-size: 34px; color: var(--ink-2); line-height: 1.1; }
+.launch-stats .l code { font-size: 33px; color: var(--ink); font-weight: 500; }
+.launch-stats .flaw { color: var(--flaw-ink); }
+
+.card-book { margin-top: auto; }
+.card-book .book {
+  --label-w: 56px; --row-h: 24px; --pitch: calc((1456px - var(--label-w)) / 81); --bar-w: calc(var(--pitch) * 0.54);
+  --h-bar: 16px; --h-stub: 5px; --h-major: 24px; gap: 1px;
+}
+.card-book .row-label { font-size: 15px; padding-bottom: 4px; }
+.card-book .row-title { display: none; }
+.card-book .row-num { font-size: 15px; width: 40px; }
+.card-foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px; gap: 24px; }
+.card-foot .legend { font-size: 25px; gap: 8px 26px; flex-wrap: nowrap; }
+.card-foot .legend-group, .card-foot .legend-items { flex-wrap: nowrap; }
+.card-foot .legend .m { --pitch: 14px; --bar-w: 9px; --row-h: 30px; --h-bar: 19px; --h-stub: 7px; --h-major: 28px; }
+.card-foot .legend-item { gap: 6px; }
+.card-foot .legend-label { padding-bottom: 2px; }
+.url { font-family: var(--mono); font-size: 24px; color: var(--ink-2); white-space: nowrap; }
+.launch-url { text-align: right; margin-top: 14px; font-size: 22px; color: var(--ink-3); }
+.caption { font-family: var(--mono); font-size: 22px; color: var(--ink-2); white-space: nowrap; }
+
+/* ---------- README hero ---------- */
+.hero-card .frame { padding: 56px 64px 48px; }
+.hero-title { display: flex; align-items: baseline; gap: 28px; flex-wrap: wrap; }
+.hero-title h1 { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; margin: 0; }
+.hero-title p { font-size: 28px; color: var(--ink-2); margin: 0; }
+.hero-sub { font-size: 24px; color: var(--ink-2); margin: 14px 0 0; }
+.hero-legend { margin-top: 26px; }
+.hero-legend .legend { font-size: 22px; gap: 10px 36px; }
+.hero-legend .legend-head { font-size: 17px; }
+.hero-legend .legend .m { --pitch: 13px; --bar-w: 9px; --row-h: 28px; --h-bar: 18px; --h-stub: 7px; --h-major: 27px; }
+.hero-legend .legend-count { font-size: 19px; }
+.hero-book { margin-top: 26px; }
+.hero-book .book {
+  --label-w: 384px; --row-h: 29px; --pitch: calc((1472px - var(--label-w)) / 81); --bar-w: calc(var(--pitch) * 0.62);
+  --h-bar: 17px; --h-stub: 6px; --h-major: 27px; gap: 1px;
+}
+.hero-book .row-label { font-size: 19px; padding-bottom: 5px; gap: 14px; }
+.hero-book .row-num { font-size: 15px; width: 36px; }
+.hero-foot { margin-top: auto; display: flex; justify-content: space-between; font-size: 20px; color: var(--ink-3); }
+.hero-foot .url { font-size: 20px; color: var(--ink-3); }
+
+/* ---------- finding cards ---------- */
+.fc .frame { padding: 54px 72px 46px; }
+.fc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; }
+.fc-kicker { font-family: var(--mono); font-size: 22px; color: var(--ink-3); display: flex; gap: 18px; align-items: center; }
+.fc-kicker .brand-mark { width: 30px; height: 30px; flex: none; }
+.fc-kicker b { color: var(--ink); font-family: var(--sans); font-size: 25px; font-weight: 750; letter-spacing: -0.01em; }
+.fc-where { font-family: var(--mono); font-size: 24px; color: var(--ink-2); margin: 26px 0 0; }
+.fc-mid { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-bottom: 28px; }
+.fc-title { font-size: 66px; font-weight: 780; line-height: 1.04; letter-spacing: -0.035em; margin: 0; max-width: 1180px; text-wrap: balance; }
+.fc-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; margin-top: 34px; }
+.fc-label { font-family: var(--mono); font-size: 20px; color: var(--ink-3); margin: 0 0 8px; }
+.fc-says { font-size: 29px; line-height: 1.34; margin: 0; }
+.fc-check { font-size: 44px; line-height: 1.12; font-weight: 750; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+.fc-check-col { border-left: 4px solid var(--k-major); padding-left: 28px; }
+.fc-code { margin-top: auto; }
+.fc-code .lean { font-size: 20px; line-height: 1.5; padding: 22px 28px; margin: 0; overflow: hidden; border-radius: 4px; }
+.fc-foot { display: flex; justify-content: space-between; margin-top: 14px; font-family: var(--mono); font-size: 19px; color: var(--ink-3); }
+
+.stamp {
+  flex: none; border: 3px solid var(--k-major); color: var(--flaw-ink); padding: 12px 20px 14px; border-radius: 3px;
+  display: grid; gap: 2px; text-align: left; min-width: 300px; background: var(--panel);
+}
+.stamp-kind { font-family: var(--mono); font-size: 19px; display: flex; align-items: center; gap: 10px; }
+.stamp-kind .m { --pitch: 12px; --bar-w: 9px; --row-h: 24px; --h-bar: 16px; --h-major: 24px; }
+.stamp-kind .m::before { bottom: 0; }
+.stamp-flaw { font-size: 36px; font-weight: 780; letter-spacing: -0.02em; line-height: 1.1; }
+.stamp-verdict { font-family: var(--mono); font-size: 18px; color: var(--ink-2); }

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ch13.one-mistake-vs-five-or-six",
+    "group": "Arguments that don't follow as written",
+    "title": "The seven questions contradict themselves",
+    "where": "Chapter 13, Seeing Green",
+    "says": "Every business must answer seven questions. Getting five or six right \"might work\". A few lines later: any one mistake \"is enough to doom your company\".",
+    "check": "Can both sentences be true?",
+    "why": "A company with six good answers has made one mistake. If one mistake dooms it, six right cannot work. Lean proves no scorecard satisfies both.",
+    "fix": "Read \"is enough to doom\" as \"can doom\". Then the scorecard is consistent: seven right succeeds, zero fails, and the middle is uncertain."
+  },
+  {
+    "id": "ch13.tesla-instructive",
+    "group": "Arguments that don't follow as written",
+    "title": "Tesla, 7 for 7: a rule built on one survivor",
+    "where": "Chapter 13, Tesla: 7 for 7",
+    "says": "Nail all seven questions and you will succeed. Tesla got all seven right, so its success is instructive.",
+    "check": "Was any company with seven good answers allowed to fail?",
+    "why": "The chapter studies failures with bad answers and one success with good ones, graded after the outcome was known. A company that answered all seven well and still failed would break the rule. The chapter never looks for one.",
+    "fix": "The rule holds on the cases shown. It holds in general only if no seven-for-seven company ever failed, which needs a search the book doesn't do."
+  },
+  {
+    "id": "ch06.design-evidence",
+    "group": "Arguments that don't follow as written",
+    "title": "Planning is defended only with planners who won",
+    "where": "Chapter 6, The Return of Design",
+    "says": "Jobs showed that you change the world through careful planning, not focus groups or iteration. In startups, design works best.",
+    "check": "Would the evidence look different if planning made no difference?",
+    "why": "If 90% of all founders plan, then 90% of winners planned even when planning changes nothing. The book shows only winners, so it cannot tell the two worlds apart.",
+    "fix": "Compare win rates: planners against non-planners, including the planners who failed. The book's own failed bold plan, Reber's, is the kind of case that comparison needs."
+  },
+  {
+    "id": "ch06.serial-base-rate",
+    "group": "Arguments that don't follow as written",
+    "title": "Serial founders don't rule out luck",
+    "where": "Chapter 6, You Are Not a Lottery Ticket",
+    "says": "If success were mostly luck, serial entrepreneurs probably wouldn't exist.",
+    "check": "Under pure luck, how many repeat winners should we expect?",
+    "why": "It depends on how many founders try and how often anyone wins, and the book gives neither. With 100 founders and a 1-in-10 success rate, pure luck makes a two-time winner more likely than not.",
+    "fix": "The claim holds when founders × (success rate)² is below 1/2. That is plausible for billion-dollar outcomes, and not obviously true for the many repeat million-dollar founders."
+  },
+  {
+    "id": "ch03.capitalism-vs-competition",
+    "group": "Arguments that don't follow as written",
+    "title": "\"Capitalism and competition are opposites\" uses profit two ways",
+    "where": "Chapter 3, Monopoly Capitalism",
+    "says": "Capitalism rests on accumulating capital, but under perfect competition all profits are competed away.",
+    "check": "With zero profit, can capital still grow?",
+    "why": "The profit that competition removes is economic profit, the return above normal. Capital still earns its normal return, so a competitive firm that reinvests still grows: 100 becomes 105 at 5%.",
+    "fix": "Competition stops capital growing faster than the normal rate. It does not stop it growing."
+  },
+  {
+    "id": "ch03.replacement-argument",
+    "group": "Arguments that don't follow as written",
+    "title": "Creative destruction doesn't show monopolies are harmless",
+    "where": "Chapter 3, Monopoly Capitalism",
+    "says": "Old monopolies don't strangle innovation, because the history of progress is one of better monopolies replacing incumbents.",
+    "check": "Can a monopoly that is eventually replaced still slow progress?",
+    "why": "Yes. In Lean's counter-model, progress is flat for ten periods under the incumbent, then catches up once it falls. Every incumbent gets replaced, and progress was still slowed.",
+    "fix": "Replacement shows that no monopoly stops progress for good. Whether monopolies slow it in the meantime needs separate evidence."
+  },
+  {
+    "id": "ch05.start-small-syllogism",
+    "group": "Arguments that don't follow as written",
+    "title": "\"Start small\" mixes up two points in time",
+    "where": "Chapter 5, Start Small and Monopolize",
+    "says": "Every startup is small at the start. Every monopoly dominates a large share of its market. Therefore every startup should start with a very small market.",
+    "check": "Does the conclusion follow from the two premises?",
+    "why": "A firm that starts small in a big market and dominates it later satisfies both premises. The premises describe different times.",
+    "fix": "Add the premise the section heading implies: dominate your first market from the start. Then a firm of size s with share θ is in a market of size at most s/θ."
+  },
+  {
+    "id": "ch04.war-cost-dominance",
+    "group": "Arguments that don't follow as written",
+    "title": "Microsoft vs Google: fought, then overtaken, so the fight did it?",
+    "where": "Chapter 4, War and Peace",
+    "says": "As war cost the Montagues and Capulets their children, it cost Microsoft and Google their dominance: Apple overtook them both.",
+    "check": "Would they have stayed ahead without the war?",
+    "why": "The passage shows only that they fought and were then overtaken. Chapter 3 credits Apple's rise to iOS and mobile computing, which would have happened anyway.",
+    "fix": "The conclusion needs a counterfactual the book never gives: that without the rivalry, both would have kept their lead."
+  },
+  {
+    "id": "ch08.unknown-means-hard",
+    "group": "Arguments that don't follow as written",
+    "title": "The secrets chapter is missing a box",
+    "where": "Chapter 8, Secrets",
+    "says": "Ideas come in three kinds: conventions are easy, secrets are hard but doable, mysteries are impossible.",
+    "check": "Do the three names cover every combination?",
+    "why": "How many people believe an idea and how hard it is to reach are two separate things. An idea can be easy to reach yet believed by few, and the chapter's own Airbnb and Facebook examples, \"elementary in retrospect\", sit in that missing box.",
+    "fix": "Read \"hard\" as \"hard to notice\" rather than \"hard to do\", and the split covers them."
+  },
+  {
+    "id": "ch08.hp-invention-caused",
+    "group": "Arguments that don't follow as written",
+    "title": "HP's rise and fall fits the bubble as well as it fits invention",
+    "where": "Chapter 8, The Case for Secrets",
+    "says": "HP's inventions took its value to $135 billion by mid-2000. After it stopped inventing, and as a result, its value fell to $70 billion and then $23 billion.",
+    "check": "Do the printed values force that cause?",
+    "why": "The same figures fit a company whose own worth never changed while the whole market's valuations rose and fell. Mid-2000 was the top of the tech bubble the same book describes.",
+    "fix": "Compare HP with its sector over the same years. That holds the market's swing fixed."
+  },
+  {
+    "id": "ch09.equity-reveals-commitment",
+    "group": "Arguments that don't follow as written",
+    "title": "Taking equity reveals optimism × patience, not commitment",
+    "where": "Chapter 9, Cash Is Not King",
+    "says": "Anyone who prefers part ownership to cash reveals a preference for the long term and a commitment to raising the company's value.",
+    "check": "What does the choice of equity actually reveal?",
+    "why": "A person takes equity when patience × expected payout beats the cash. An impatient optimist takes equity and a patient pessimist takes cash. The choice reveals nothing about effort: a free rider can prefer equity too.",
+    "fix": "It shows more patience only among people with the same expectations."
+  },
+  {
+    "id": "con.two-most-likely",
+    "group": "Arguments that don't follow as written",
+    "title": "The two likeliest futures are never compared",
+    "where": "Conclusion, Stagnation or Singularity?",
+    "says": "Of four possible futures, the stark choice is between the two likeliest: extinction or takeoff.",
+    "check": "Is takeoff ever shown to be likelier than recurring collapse?",
+    "why": "The text ranks recurring collapse below extinction, never below takeoff. Extinction 60%, collapse 30% and takeoff 10% meets every stated premise, yet then the two likeliest are extinction and collapse.",
+    "fix": "Add the unstated premise that takeoff is likelier than recurring collapse, and the ranking follows."
+  },
+  {
+    "id": "ch11.warby-clv",
+    "group": "Small slips in the numbers",
+    "title": "Warby Parker's lifetime value is counted as revenue",
+    "where": "Chapter 11, Marketing and Advertising",
+    "says": "Glasses start around $100. A customer buys a few pairs, so customer lifetime value is a few hundred dollars.",
+    "check": "Is price × pairs the lifetime value the book defined?",
+    "why": "The chapter defines lifetime value as net profit from a customer. Price × pairs is revenue.",
+    "fix": "With a net margin of a third or less, lifetime value is $100 or under. That fits the book's own \"dozens of dollars\" per new customer."
+  },
+  {
+    "id": "ch13.efficiency-linear",
+    "group": "Small slips in the numbers",
+    "title": "Solar efficiency can't grow like chips",
+    "where": "Chapter 13, The Engineering Question",
+    "says": "Solar cell efficiency improved slowly and linearly, from about 6% to under 25%, unlike computing's exponential growth.",
+    "check": "Could efficiency have grown exponentially?",
+    "why": "Efficiency is capped at 100%. From 6%, five doublings already pass it, so its shape can't be compared with transistor counts, which have no cap.",
+    "fix": "The absolute pace, under 0.36 points a year, is slow, and it supports the conclusion on its own."
+  },
+  {
+    "id": "ch07.instagram-19",
+    "group": "Small slips in the numbers",
+    "title": "You need 20 Instagrams, not 19",
+    "where": "Chapter 7, The Power Law of Venture Capital",
+    "says": "With a $1.5 billion fund and $250,000 checks, a firm would need 19 Instagrams ($78 million each) just to break even.",
+    "check": "Does 19 × $78 million reach $1.5 billion?",
+    "why": "19 × 78 = 1,482. That is $18 million short. $1,500 million ÷ $78 million ≈ 19.2, rounded down where breaking even needs it rounded up.",
+    "fix": "Twenty. The point that small checks can't return a large fund is unaffected."
+  },
+  {
+    "id": "ch08.fermat-statement",
+    "group": "Small slips in the numbers",
+    "title": "Fermat's Last Theorem, missing one word",
+    "where": "Chapter 8, Secrets",
+    "says": "Fermat conjectured that no integers a, b and c satisfy aⁿ + bⁿ = cⁿ for any integer n greater than 2.",
+    "check": "Is that true as worded?",
+    "why": "0³ + 1³ = 1³. Zero is an integer.",
+    "fix": "Say \"positive integers\", and it is exactly Mathlib's FermatLastTheorem."
+  }
+]

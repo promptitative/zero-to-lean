@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1600">
+<meta name="robots" content="noindex">
+<title>Zero to Lean: launch card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&amp;display=block">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="cards.css">
+</head>
+<body>
+<div class="frame">
+  <div class="launch-top">
+    <div>
+      <h1 class="launch-name">Zero to Lean</h1>
+      <p class="launch-line">Every claim in Peter Thiel's <cite>Zero to One</cite>,<br>written in Lean and checked.</p>
+      <p class="caption launch-caption">Below: all 845 claims, one mark each, one row per chapter.</p>
+    </div>
+    <div class="launch-stats">
+      <span class="n" data-stat="claims">845</span><span class="l">claims</span>
+      <span class="n" data-stat="lines">12,597</span><span class="l">lines of Lean</span>
+      <span class="n" data-stat="theorems">561</span><span class="l">theorems</span>
+      <span class="n">0</span><span class="l"><code>sorry</code></span>
+      <span class="n flaw" data-stat="flaws">52</span><span class="l flaw">flaws, <span data-stat="major">20</span> major</span>
+    </div>
+  </div>
+  <div class="card-book"><div id="book"></div></div>
+  <div class="card-foot">
+    <div id="legend"></div>
+    <span class="url">zerotolean.promptitative.com</span>
+  </div>
+</div>
+<script src="../data/bundle.js"></script>
+<script src="../js/viz.js"></script>
+<script>
+  (function () {
+    var D = window.ZTL, m = D.meta;
+    var map = { claims: m.claims, lines: m.lines, theorems: m.theorems, flaws: m.flaws, major: m.major };
+    document.querySelectorAll("[data-stat]").forEach(function (n) { n.textContent = Number(map[n.dataset.stat]).toLocaleString("en-US"); });
+    ZTLViz.renderBook(document.getElementById("book"), D, {});
+    ZTLViz.renderLegend(document.getElementById("legend"), D, { compact: true, counts: false });
+  })();
+</script>
+</body>
+</html>

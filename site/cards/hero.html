@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="hero-card">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1600">
+<meta name="robots" content="noindex">
+<title>Zero to Lean: the book as marks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&amp;display=block">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="cards.css">
+</head>
+<body>
+<div class="frame">
+  <div class="hero-title">
+    <h1>Zero to Lean</h1>
+    <p>Every claim in Peter Thiel's <cite>Zero to One</cite>, written in Lean and checked.</p>
+  </div>
+  <p class="hero-sub">All <span data-stat="claims">845</span> claims in book order, one mark per claim and one row per chapter, by what Lean found.</p>
+  <div class="hero-legend"><div id="legend"></div></div>
+  <div class="hero-book"><div id="book"></div></div>
+  <div class="hero-foot">
+    <span><span data-stat="theorems">561</span> theorems · <span data-stat="lines">12,597</span> lines of Lean · 0 <code>sorry</code> · <span data-stat="flaws">52</span> flaws, <span data-stat="major">20</span> major</span>
+    <span class="url">zerotolean.promptitative.com</span>
+  </div>
+</div>
+<script src="../data/bundle.js"></script>
+<script src="../js/viz.js"></script>
+<script>
+  (function () {
+    var D = window.ZTL, m = D.meta;
+    var map = { claims: m.claims, lines: m.lines, theorems: m.theorems, flaws: m.flaws, major: m.major };
+    document.querySelectorAll("[data-stat]").forEach(function (n) { n.textContent = Number(map[n.dataset.stat]).toLocaleString("en-US"); });
+    ZTLViz.renderBook(document.getElementById("book"), D, {});
+    ZTLViz.renderLegend(document.getElementById("legend"), D, {});
+  })();
+</script>
+</body>
+</html>

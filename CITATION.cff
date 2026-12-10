@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Zero to Lean: Zero to One, checked in Lean 4"
+authors:
+  - alias: promptitative
+repository-code: "https://github.com/promptitative/zero-to-lean"
+url: "https://zerotolean.promptitative.com"
+license: MIT
+date-released: 2026-12-10
+keywords: [lean4, formal-verification, mathlib, argument-mapping, zero-to-one]

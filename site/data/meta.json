@@ -1,0 +1,37 @@
+{
+  "repo": "https://github.com/promptitative/zero-to-lean",
+  "claims": 845,
+  "theorems": 561,
+  "lines": 12597,
+  "flaws": 52,
+  "minor": 32,
+  "major": 20,
+  "verdicts": {
+    "proved": 194,
+    "witnessed": 145,
+    "computed": 61,
+    "repaired": 52,
+    "refuted": 0,
+    "premise": 393
+  },
+  "chapters": {
+    "0": "Preface: Zero to One",
+    "1": "The Challenge of the Future",
+    "2": "Party Like It's 1999",
+    "3": "All Happy Companies Are Different",
+    "4": "The Ideology of Competition",
+    "5": "Last Mover Advantage",
+    "6": "You Are Not a Lottery Ticket",
+    "7": "Follow the Money",
+    "8": "Secrets",
+    "9": "Foundations",
+    "10": "The Mechanics of Mafia",
+    "11": "If You Build It, Will They Come?",
+    "12": "Man and Machine",
+    "13": "Seeing Green",
+    "14": "The Founder's Paradox",
+    "15": "Conclusion: Stagnation or Singularity?",
+    "16": "Cross-chapter checks"
+  },
+  "lean": "4.36.0"
+}

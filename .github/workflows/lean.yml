@@ -1,0 +1,20 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Audit (no sorry, only standard axioms)
+        run: ./tools/audit.sh
+      - name: Report is up to date
+        run: |
+          lake exe report
+          python3 tools/site_data.py
+          git diff --exit-code REPORT.md site/data/claims.json site/data/meta.json

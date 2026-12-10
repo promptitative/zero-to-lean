@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="fc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1600">
+<meta name="robots" content="noindex">
+<title>Zero to Lean: finding card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&amp;display=block">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="cards.css">
+</head>
+<body>
+<div class="frame">
+  <div class="fc-top">
+    <div>
+      <p class="fc-kicker">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" style="fill: var(--ink)"/><ellipse cx="11.5" cy="16" rx="4.6" ry="8" style="fill: none; stroke: var(--paper)" stroke-width="3"/><rect x="20" y="7" width="4.5" height="18" rx="0.8" style="fill: var(--k-major)"/></svg>
+        <b>Zero to Lean</b><span id="num"></span>
+      </p>
+      <p class="fc-where" id="where"></p>
+    </div>
+    <div class="stamp" id="stamp"></div>
+  </div>
+  <div class="fc-mid">
+  <h1 class="fc-title" id="title"></h1>
+  <div class="fc-cols">
+    <div>
+      <p class="fc-label">The book says</p>
+      <p class="fc-says" id="says"></p>
+    </div>
+    <div class="fc-check-col">
+      <p class="fc-label">The check it fails</p>
+      <p class="fc-check" id="check"></p>
+    </div>
+  </div>
+  </div>
+  <div class="fc-code" id="code"></div>
+  <div class="fc-foot"><span id="src"></span><span>zerotolean.promptitative.com</span></div>
+</div>
+<script src="../data/bundle.js"></script>
+<script src="../js/viz.js"></script>
+<script>
+  (function () {
+    var D = window.ZTL;
+    var id = new URLSearchParams(location.search).get("id") || D.findings[0].id;
+    var i = D.findings.findIndex(function (f) { return f.id === id; });
+    if (i < 0) i = 0;
+    var f = D.findings[i];
+    var c = D.claims.filter(function (x) { return x.id === f.id; })[0];
+    function set(id, text) { document.getElementById(id).textContent = text; }
+    set("num", "Finding " + (i + 1) + " of " + D.findings.length);
+    set("where", f.where);
+    set("title", f.title);
+    set("says", f.says);
+    set("check", f.check);
+    set("src", c.file + ", line " + c.line);
+    var stamp = document.getElementById("stamp");
+    var kind = document.createElement("span");
+    kind.className = "stamp-kind";
+    var g = document.createElement("i");
+    g.className = "m k-" + ZTLViz.kindOf(c);
+    kind.appendChild(g);
+    kind.appendChild(document.createTextNode(c.minor ? "minor flaw" : "major flaw"));
+    stamp.appendChild(kind);
+    var fl = document.createElement("span");
+    fl.className = "stamp-flaw";
+    fl.textContent = c.flaw;
+    stamp.appendChild(fl);
+    var v = document.createElement("span");
+    v.className = "stamp-verdict";
+    v.textContent = "verdict: " + c.verdict;
+    stamp.appendChild(v);
+    var code = D.lean[f.id];
+    if (code) {
+      var pre = document.createElement("pre");
+      pre.className = "lean";
+      var el = document.createElement("code");
+      code.split(/(\bdef\b|\btheorem\b|\bProp\b|\bprop\b|\bverdict\b|¬)/).forEach(function (part) {
+        if (!part) return;
+        var s;
+        if (part === "¬") { s = document.createElement("span"); s.className = "neg"; s.textContent = part; }
+        else if (/^(def|theorem|Prop|prop|verdict)$/.test(part)) { s = document.createElement("span"); s.className = "kw"; s.textContent = part; }
+        else s = document.createTextNode(part);
+        el.appendChild(s);
+      });
+      pre.appendChild(el);
+      document.getElementById("code").appendChild(pre);
+    }
+  })();
+</script>
+</body>
+</html>

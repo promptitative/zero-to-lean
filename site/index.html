@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero to Lean: every claim in Zero to One, checked in Lean</title>
+<meta name="description" content="Every claim in Peter Thiel's Zero to One, written in Lean 4 and checked: 845 claims, 561 theorems, 0 sorry, 52 flaws (20 major). Each finding shows what the book says, the check it fails, what would fix it, and the proof.">
+<link rel="canonical" href="https://zerotolean.promptitative.com/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zero to Lean">
+<meta property="og:title" content="Zero to Lean: every claim in Zero to One, checked in Lean">
+<meta property="og:description" content="845 claims from Peter Thiel's Zero to One, written in Lean 4. 561 theorems, 0 sorry, 52 flaws (20 major), each with the check it fails and its proof.">
+<meta property="og:url" content="https://zerotolean.promptitative.com/">
+<meta property="og:image" content="https://zerotolean.promptitative.com/img/card.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Zero to Lean: 845 marks, one per claim in Zero to One, with the 52 flaws in vermilion. 845 claims, 561 theorems, 0 sorry, 52 flaws.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zero to Lean: every claim in Zero to One, checked in Lean">
+<meta name="twitter:description" content="845 claims, 561 theorems, 0 sorry, 52 flaws (20 major). What the book says, the check it fails, what would fix it, and the proof.">
+<meta name="twitter:image" content="https://zerotolean.promptitative.com/img/card.png">
+<meta name="twitter:image:alt" content="Zero to Lean: 845 marks, one per claim in Zero to One, with the 52 flaws in vermilion.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#main" aria-label="Zero to Lean, top of page">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" style="fill: var(--ink)"/><ellipse cx="11.5" cy="16" rx="4.6" ry="8" style="fill: none; stroke: var(--paper)" stroke-width="3"/><rect x="20" y="7" width="4.5" height="18" rx="0.8" style="fill: var(--k-major)"/></svg>
+      <span>Zero to Lean</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#findings">Findings</a>
+      <a href="#claims">Every claim</a>
+      <a href="#method">Method</a>
+      <a href="#limits">Limits</a>
+      <a href="https://github.com/promptitative/zero-to-lean">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="hero-head">
+      <h1 id="title">Zero to Lean</h1>
+      <p class="lede">Every claim in Peter Thiel's <cite>Zero to One</cite>, written in Lean and checked.</p>
+    </div>
+    <dl class="stats" id="stats">
+      <div class="stat"><dt>claims</dt><dd data-stat="claims">845</dd></div>
+      <div class="stat"><dt>lines of Lean</dt><dd data-stat="lines">12,597</dd></div>
+      <div class="stat"><dt>theorems</dt><dd data-stat="theorems">561</dd></div>
+      <div class="stat"><dt><code>sorry</code><span class="sub">unproved steps</span></dt><dd>0</dd></div>
+      <div class="stat stat-flaws"><dt>flaws<span class="sub"><span data-stat="major">20</span> major, <span data-stat="minor">32</span> minor</span></dt><dd data-stat="flaws">52</dd></div>
+    </dl>
+  </section>
+
+  <section class="viz wrap" aria-labelledby="viz-title">
+    <div class="viz-head">
+      <div>
+        <h2 class="viz-title" id="viz-title">The whole book, one mark per claim</h2>
+        <p class="viz-sub">In book order, one row per chapter. Hover or focus a mark to read it; select it to open it below.</p>
+      </div>
+      <div id="legend" role="group" aria-label="Legend"></div>
+    </div>
+    <div id="book" role="group" aria-label="845 claims in book order. Use the arrow keys to move between claims and Enter to open one."></div>
+    <div class="panel" id="panel" aria-live="polite">
+      <p class="panel-hint">Select any mark to read the claim, how it was read, and its Lean source. The tallest marks are the 20 major flaws. The short grey stubs are premises: recorded, not checked.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="findings" aria-labelledby="findings-title">
+    <div class="section-head">
+      <span class="idx" aria-hidden="true">001</span>
+      <h2 id="findings-title">What we found</h2>
+      <p class="section-lede">Sixteen of the 52 flaws: twelve arguments that don't follow as written, and four slips in the numbers. Each one reads in the same order: what the book says, the check it fails, what would make it true, and the proof.</p>
+    </div>
+    <div class="findings">
+      <nav class="flist" id="flist" aria-label="Findings"></nav>
+      <article class="fcard" id="fcard" tabindex="-1"></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="claims" aria-labelledby="claims-title">
+    <div class="section-head">
+      <span class="idx" aria-hidden="true">010</span>
+      <h2 id="claims-title">Every claim</h2>
+      <p class="section-lede">All 845 claims in book order. Filter or search them, and open a row to see how the claim was read, what the check found, and where its Lean source is.</p>
+    </div>
+    <form class="filters" id="filters" role="search" aria-label="Filter claims">
+      <label class="field">Chapter
+        <select id="f-chapter"><option value="all">All chapters</option></select>
+      </label>
+      <label class="field">Verdict
+        <select id="f-verdict"><option value="all">All verdicts</option></select>
+      </label>
+      <label class="check"><input type="checkbox" id="f-flaws"> Flaws only</label>
+      <label class="check"><input type="checkbox" id="f-minor" checked> Show minor flaws</label>
+      <label class="field field-q">Search
+        <input type="search" id="f-q" placeholder="A word, a phrase or a claim id" autocomplete="off" spellcheck="false">
+      </label>
+      <button class="btn-plain" type="reset">Clear filters</button>
+    </form>
+    <p class="count" id="count" aria-live="polite">845 claims</p>
+    <ol class="claims" id="claims-list"></ol>
+    <button class="btn-plain more" id="more" type="button" hidden>Show more claims</button>
+  </section>
+
+  <section class="section wrap" id="method" aria-labelledby="method-title">
+    <div class="section-head">
+      <span class="idx" aria-hidden="true">011</span>
+      <h2 id="method-title">How it works</h2>
+      <p class="section-lede">Each statement in the book becomes one claim in Lean: the claim in plain words, a reading that says how the words were turned into logic, the Lean proposition, and a verdict.</p>
+    </div>
+    <div class="verdicts">
+      <div class="verdict">
+        <div class="verdict-head"><i class="m k-proved" aria-hidden="true"></i><h3>proved</h3><span class="num" data-verdict="proved">194</span></div>
+        <p>The statement follows from the premises written in the file: a real inference, or a general theorem.</p>
+      </div>
+      <div class="verdict">
+        <div class="verdict-head"><i class="m k-computed" aria-hidden="true"></i><h3>computed</h3><span class="num" data-verdict="computed">61</span></div>
+        <p>The book's own figures, recomputed. They agree.</p>
+      </div>
+      <div class="verdict">
+        <div class="verdict-head"><i class="m k-witnessed" aria-hidden="true"></i><h3>witnessed</h3><span class="num" data-verdict="witnessed">145</span></div>
+        <p>Lean is shown a model in which the statement holds. That shows it is coherent, for example that two claims can hold together. It does not show it is true of the world.</p>
+      </div>
+      <div class="verdict">
+        <div class="verdict-head"><span class="pair" aria-hidden="true"><i class="m k-major"></i><i class="m k-minor"></i></span><h3>repaired</h3><span class="num" data-verdict="repaired">52</span></div>
+        <p>False as the book states it. A nearby statement, usually the claim plus the assumption the book left out, is proved. Every repaired claim names its flaw: <span data-stat="major">20</span> major, <span data-stat="minor">32</span> minor.</p>
+      </div>
+      <div class="verdict">
+        <div class="verdict-head"><i class="m k-none" aria-hidden="true"></i><h3>refuted</h3><span class="num" data-verdict="refuted">0</span></div>
+        <p>False as read, with no repair offered. No claim ended here: every claim that failed had a nearby version that holds.</p>
+      </div>
+      <div class="verdict">
+        <div class="verdict-head"><i class="m k-premise" aria-hidden="true"></i><h3>premise</h3><span class="num" data-verdict="premise">393</span></div>
+        <p>An empirical or normative claim: history, data or advice. Logic cannot prove it, so it is recorded as an assumption, and the arguments that use it can be checked.</p>
+      </div>
+    </div>
+
+    <div class="method-grid">
+      <div>
+        <div class="method-block">
+          <h3>A verdict carries its proof</h3>
+          <p>A verdict is a Lean value that holds its evidence. To mark a claim proved, witnessed or computed, the file has to supply a proof of it. To mark it repaired, the file has to supply two: a proof that the claim fails as read, and a proof of the nearby version that holds. Only a premise takes no proof. So the ledger cannot report a result Lean did not check, and the report generator refuses to run if a flaw and its verdict disagree.</p>
+          <pre class="lean" id="verdict-code"><code>inductive Verdict (P : Prop) : Type
+  | proved (h : P)
+  | witnessed (h : P)
+  | computed (h : P)
+  | refuted (h : ¬P)
+  | repaired (Q : Prop) (h : ¬P) (fix : Q)
+  | premise</code></pre>
+          <p class="lean-src">ZeroToLean/Core.lean</p>
+        </div>
+      </div>
+      <div>
+        <div class="method-block">
+          <h3>Each chapter has a consistency model</h3>
+          <p>Each of the 14 chapters and the Conclusion ends with a claim called <code>consistent</code>: one model in which all of that part's premises hold at once. No chapter's premises contradict each other outright. The contradictions found are between particular sentences, read literally.</p>
+        </div>
+        <div class="method-block">
+          <h3>A second, independent referee pass</h3>
+          <p>The chapter files were written in parallel. Then every flagged flaw went through a second, independent referee pass that read it against the book. That pass dropped flaws that attacked views Thiel reports in order to reject them, or framings he presents as a "lie". It also relabelled claims whose "proof" was only an existence witness: they count as witnessed, not proved.</p>
+        </div>
+        <div class="method-block">
+          <h3>Check it yourself</h3>
+          <p>Lean 4.36.0 with Mathlib. The whole ledger depends only on Lean's three standard axioms: <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.</p>
+          <pre class="lean"><code>lake exe cache get   <span class="cm"># Mathlib binaries, first time only</span>
+lake build           <span class="cm"># checks every proof</span>
+./tools/audit.sh     <span class="cm"># fails on sorry or extra axioms</span>
+lake exe report      <span class="cm"># rewrites REPORT.md from the ledger</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="limits" aria-labelledby="limits-title">
+    <div class="section-head">
+      <span class="idx" aria-hidden="true">100</span>
+      <h2 id="limits-title">Limits</h2>
+      <p class="section-lede">A formalization is only as good as its readings. Here is what the checks do not cover.</p>
+    </div>
+    <div class="limits">
+      <div class="limit">
+        <h3>Readings are interpretations</h3>
+        <p>Every claim has a reading that says how its words were turned into logic. That is where a reader can disagree. The most contestable flaws carry both a literal and a charitable version.</p>
+      </div>
+      <div class="limit">
+        <h3>Premises are recorded, not checked</h3>
+        <p><span data-verdict="premise">393</span> claims, about <span id="premise-share">46%</span> of the ledger, are history, data or advice that logic cannot check. They are written down as assumptions so that the arguments that use them can be checked.</p>
+      </div>
+      <div class="limit">
+        <h3>Lean checks our formalization, not the book</h3>
+        <p>A proof shows what follows from the reading written down in the file. It cannot show that the reading is what the book means, or that the book's facts are true. A few date checks use facts from outside the book, and their readings say so.</p>
+      </div>
+      <div class="limit">
+        <h3>Claims are paraphrased</h3>
+        <p>Each claim is a paraphrase that quotes at most a short phrase. The book's text is not included.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <p>Made with Lean, coffee and AI by <a href="https://github.com/promptitative/zero-to-lean">promptitative</a>.</p>
+      <p>Code and data under the <a href="https://github.com/promptitative/zero-to-lean/blob/main/LICENSE">MIT licence</a>. Not affiliated with the book's authors or publisher.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/promptitative/zero-to-lean">Source on GitHub</a> · <a href="https://github.com/promptitative/zero-to-lean/blob/main/REPORT.md">Full report</a></p>
+      <p class="bits" aria-hidden="true">0 → 1 → Lean</p>
+    </div>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="data/bundle.js"></script>
+<script src="js/viz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
